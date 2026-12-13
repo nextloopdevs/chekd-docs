@@ -1,0 +1,169 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "CHEKD",
+  "colors": {
+    "primary": "#5d87ff",
+    "light": "#8aa9ff",
+    "dark": "#3f63d6"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Team Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "index",
+              "team/getting-started/how-chekd-works",
+              "team/getting-started/create-account",
+              "team/getting-started/logging-in",
+              "team/getting-started/dashboard",
+              "team/getting-started/your-profile"
+            ]
+          },
+          {
+            "group": "Locations",
+            "pages": [
+              "team/locations/locations",
+              "team/locations/location-dashboard",
+              "team/locations/archiving-locations"
+            ]
+          },
+          {
+            "group": "Workforce",
+            "pages": [
+              "team/workforce/team-members",
+              "team/workforce/user-roles",
+              "team/workforce/operators",
+              "team/workforce/credentials"
+            ]
+          },
+          {
+            "group": "Equipment",
+            "pages": [
+              "team/equipment/equipment",
+              "team/equipment/equipment-categories",
+              "team/equipment/import-export",
+              "team/equipment/qr-codes",
+              "team/equipment/clone-transfer-alerts"
+            ]
+          },
+          {
+            "group": "Inspections",
+            "pages": [
+              "team/forms/form-builder",
+              "team/inspections/inspection-forms",
+              "team/inspections/conducting-inspections",
+              "team/inspections/inspection-records"
+            ]
+          },
+          {
+            "group": "Faults & Advisories",
+            "pages": [
+              "team/faults-advisories/faults",
+              "team/faults-advisories/advisories"
+            ]
+          },
+          {
+            "group": "Schedules",
+            "pages": [
+              "team/schedules/schedules"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "team/resources/resource-forms",
+              "team/resources/form-templates",
+              "team/resources/submissions",
+              "team/resources/files",
+              "team/resources/links"
+            ]
+          },
+          {
+            "group": "Communication",
+            "pages": [
+              "team/communication/announcements",
+              "team/communication/incidents"
+            ]
+          },
+          {
+            "group": "Attendance",
+            "pages": [
+              "team/attendance/attendance",
+              "team/attendance/attendance-forms"
+            ]
+          },
+          {
+            "group": "Requisitions",
+            "pages": [
+              "team/requisitions/requisitions",
+              "team/requisitions/request-for-quotation"
+            ]
+          },
+          {
+            "group": "Trackers",
+            "pages": [
+              "team/trackers/overview",
+              "team/trackers/creating-trackers",
+              "team/trackers/items",
+              "team/trackers/tracker-forms",
+              "team/trackers/activity",
+              "team/trackers/sign-off",
+              "team/trackers/downloads",
+              "team/trackers/tracker-settings"
+            ]
+          },
+          {
+            "group": "Reports",
+            "pages": [
+              "team/reports/activity-reports"
+            ]
+          },
+          {
+            "group": "Account & Settings",
+            "pages": [
+              "team/account/subscription-and-billing",
+              "team/account/general-settings",
+              "team/account/account-details"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Operator Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "operators/getting-started",
+              "operators/signing-up",
+              "operators/organisations",
+              "operators/dashboard"
+            ]
+          },
+          {
+            "group": "Your Work",
+            "pages": [
+              "operators/inspections",
+              "operators/faults-advisories",
+              "operators/forms",
+              "operators/attendance",
+              "operators/trackers",
+              "operators/announcements-incidents"
+            ]
+          },
+          {
+            "group": "Your Account",
+            "pages": [
+              "operators/credentials",
+              "operators/profile"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

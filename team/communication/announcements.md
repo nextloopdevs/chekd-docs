@@ -2,8 +2,6 @@
 title: Announcements
 ---
 
-# Announcements
-
 Announcements are messages for the people who work for you — a new site rule, a delivery schedule, a
 safety alert. Post one for a single location or for **All Locations**. Your team members and the
 operators linked to your organisation can read published announcements.

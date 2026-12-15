@@ -2,8 +2,6 @@
 title: Import and export
 ---
 
-# Import and export
-
 Import lets you add many pieces of equipment at once from a spreadsheet. Export downloads your
 equipment register as an Excel file.
 

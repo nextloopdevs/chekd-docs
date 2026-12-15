@@ -2,8 +2,6 @@
 title: Attendance sign-in form
 ---
 
-# Attendance sign-in form
-
 Attendance records who is on site. Each location has a sign-in screen showing a QR code. People scan it
 with their phone, fill in your sign-in form, and are signed in. When they leave, they scan again and tap
 **Sign Out**.

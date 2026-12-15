@@ -2,8 +2,6 @@
 title: Locations
 ---
 
-# Locations
-
 A location is a site, building or area that belongs to your organisation. Equipment, inspections,
 faults, schedules, forms, files, trackers and attendance are all linked to a location, so add your
 locations first.

@@ -2,8 +2,6 @@
 title: Creating your account
 ---
 
-# Creating your account
-
 Signing your business up for CHEKD takes a couple of minutes. You only need an email address to
 start; the rest is collected on a short welcome page.
 

@@ -2,8 +2,6 @@
 title: Credentials
 ---
 
-# Credentials
-
 Credentials are the cards and documents that show a person is qualified to work: a CSCS card, a
 driving licence, a right-to-work document, a training certificate, or anything else your organisation
 needs. Each person keeps their credentials in **My Credentials**; your organisation sees the ones

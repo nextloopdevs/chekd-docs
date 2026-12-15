@@ -2,8 +2,6 @@
 title: User roles
 ---
 
-# User roles
-
 A user role is a named set of permissions. Every team member has exactly one role. Change a role and
 everyone who has it is updated straight away.
 

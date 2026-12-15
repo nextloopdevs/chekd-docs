@@ -2,8 +2,6 @@
 title: Requests for quotation
 ---
 
-# Requests for quotation
-
 A request for quotation (RFQ) asks a supplier to quote for some or all of the items on a
 **[requisition](/team/requisitions/requisitions)**. CHEKD emails the supplier a PDF and a link to a page
 where they can read the request and reply with comments. Suppliers do not need a CHEKD account.

@@ -2,8 +2,6 @@
 title: Schedules
 ---
 
-# Schedules
-
 A schedule is a piece of planned work on a piece of equipment — a service, a repair, a calibration, an
 annual inspection. Give it a date and a person, and CHEKD emails them a reminder before it is due.
 

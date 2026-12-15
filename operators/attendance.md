@@ -2,8 +2,6 @@
 title: Signing in and out
 ---
 
-# Signing in and out
-
 Many sites ask you to sign in when you arrive and sign out when you leave, so they know who is on site.
 
 ## Signing in

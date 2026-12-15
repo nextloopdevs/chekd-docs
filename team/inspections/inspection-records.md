@@ -2,8 +2,6 @@
 title: Inspection records
 ---
 
-# Inspection records
-
 Every completed inspection is kept as a record: who inspected what, when, where, their answers, photos
 and signature. These records are your evidence for audits.
 

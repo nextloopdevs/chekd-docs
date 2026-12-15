@@ -2,8 +2,6 @@
 title: Your dashboard
 ---
 
-# Your dashboard
-
 The dashboard is the first page you see after logging in. It gives you the headline figures for your
 organisation and shortcuts to the areas that need attention.
 

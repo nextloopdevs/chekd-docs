@@ -2,8 +2,6 @@
 title: Signing up
 ---
 
-# Signing up
-
 Your operator account is free and belongs to you. You keep it when you change jobs, and use the same
 account for every organisation you work for.
 

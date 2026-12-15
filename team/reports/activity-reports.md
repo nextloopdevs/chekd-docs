@@ -2,8 +2,6 @@
 title: Activity reports
 ---
 
-# Activity reports
-
 An activity report is an email summary of what has happened on your sites — inspections, faults,
 incidents, attendance, tracker progress and more — sent daily, weekly or monthly. Each person sets up
 their own report.

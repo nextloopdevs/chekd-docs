@@ -2,8 +2,6 @@
 title: Equipment
 ---
 
-# Equipment
-
 The equipment register is a list of every piece of equipment your organisation looks after, at every
 location. Each piece of equipment has its own page with its details, QR code, files, links,
 inspections, faults, advisories and scheduled actions.

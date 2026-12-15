@@ -2,8 +2,6 @@
 title: Items and forms
 ---
 
-# Items and forms
-
 Each row of a tracker is an item. This page explains how to work with items and fill in their forms.
 
 > Read **[Trackers overview](/team/trackers/overview)** first.

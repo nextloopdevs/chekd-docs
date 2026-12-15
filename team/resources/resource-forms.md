@@ -2,8 +2,6 @@
 title: Forms
 ---
 
-# Forms
-
 Forms are for anything that is not an equipment inspection: permits to work, site checklists, audits,
 toolbox talks, risk assessments. Each form belongs to a location. People fill it in on their phone by
 opening its link or scanning its QR code, and every completed form is kept as a

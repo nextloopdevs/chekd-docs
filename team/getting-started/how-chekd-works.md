@@ -2,8 +2,6 @@
 title: How CHEKD works
 ---
 
-# How CHEKD works
-
 This page explains the ideas that the rest of the Team Guide builds on. Read it once and the other
 pages will make more sense.
 

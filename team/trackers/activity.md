@@ -2,8 +2,6 @@
 title: Tracker activity
 ---
 
-# Tracker activity
-
 CHEKD records every change made on a tracker: who changed which field on which item, when, and the new
 value. Use it to see what has happened on site, or to answer "who changed this?".
 

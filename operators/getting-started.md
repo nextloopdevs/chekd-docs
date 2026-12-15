@@ -2,8 +2,6 @@
 title: Getting started for operators
 ---
 
-# Getting started for operators
-
 As an operator, you are the person on the ground: you inspect equipment, report faults and
 incidents, fill in forms, sign in at sites and work on trackers. You do this for the organisations
 that use CHEKD to look after their locations and equipment.

@@ -2,8 +2,6 @@
 title: Requisitions
 ---
 
-# Requisitions
-
 A requisition is a request for materials or equipment for a site. It lists the items needed, how many,
 and by when. As items are ordered and delivered, the people dealing with the requisition record the
 supplier, purchase order number, delivery date and quantity received, and CHEKD keeps track of what is

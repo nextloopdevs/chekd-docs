@@ -2,8 +2,6 @@
 title: Sign-off
 ---
 
-# Sign-off
-
 Sign-off lets an outside contact, such as the main contractor or client, review completed work on a
 tracker and sign it off. The contact does not need a CHEKD account: they receive an email with a private
 link, look through the completed forms, and sign each stage on screen.

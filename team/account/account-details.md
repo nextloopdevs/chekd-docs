@@ -2,8 +2,6 @@
 title: Account details
 ---
 
-# Account details
-
 ## Where to find it
 
 **System › Account**, then the item in the left menu.

@@ -2,8 +2,6 @@
 title: Tracker settings
 ---
 
-# Tracker settings
-
 These settings apply to every tracker in your organisation.
 
 ## Where to find it

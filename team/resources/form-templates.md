@@ -2,8 +2,6 @@
 title: Form templates
 ---
 
-# Form templates
-
 A form template is a form design you can reuse. When you create a form, choose a template under
 **Use A Template** and the new form starts with the template's questions. Templates are useful when
 each location needs its own copy of the same form.

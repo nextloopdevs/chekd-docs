@@ -2,8 +2,6 @@
 title: Conducting inspections
 ---
 
-# Conducting inspections
-
 Inspections are carried out on a phone or tablet, by scanning the QR code on the equipment. This page
 describes the steps, so you know what your team members and operators see. Operators have the same
 steps in their own guide: **[Inspections for operators](/operators/inspections)**.

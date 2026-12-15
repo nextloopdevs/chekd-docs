@@ -2,8 +2,6 @@
 title: QR codes
 ---
 
-# QR codes
-
 Every piece of equipment has its own QR code. Print it and stick it on the equipment. When an operator
 or team member scans it with their phone, CHEKD opens the equipment's inspection form, ready to fill in.
 

@@ -2,8 +2,6 @@
 title: Welcome to CHEKD
 ---
 
-# Welcome to CHEKD
-
 CHEKD helps your organisation stay safety compliant. It keeps a record of every piece of equipment
 at every location, lets people inspect that equipment with your own digital forms, and tracks faults,
 maintenance and paperwork from the moment they are reported until they are closed.

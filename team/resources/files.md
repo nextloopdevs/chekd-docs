@@ -2,8 +2,6 @@
 title: Files
 ---
 
-# Files
-
 Use folders to keep the documents people need on site: method statements, risk assessments, manuals,
 certificates, site rules. A folder can be shared by link or QR code — anyone who opens it can view and
 download the files, without logging in.

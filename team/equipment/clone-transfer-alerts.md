@@ -2,8 +2,6 @@
 title: Clone, transfer and alerts
 ---
 
-# Clone, transfer and alerts
-
 > New to equipment? Start with **[Equipment](/team/equipment/equipment)**.
 
 ## Cloning equipment

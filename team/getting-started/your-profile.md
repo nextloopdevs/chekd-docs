@@ -2,8 +2,6 @@
 title: Your profile
 ---
 
-# Your profile
-
 Everything about your own account is in the menu under your name, at the top right of every page.
 
 ## Where to find it

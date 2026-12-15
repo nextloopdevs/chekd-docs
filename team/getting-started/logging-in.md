@@ -2,8 +2,6 @@
 title: Logging in
 ---
 
-# Logging in
-
 Team members and operators use the same login page.
 
 ## Logging in

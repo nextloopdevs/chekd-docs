@@ -2,8 +2,6 @@
 title: Trackers
 ---
 
-# Trackers
-
 A tracker follows the progress of many similar items — such as the plots on a building site — through the
 forms each one needs. An organisation can add you to a tracker so you can fill in its forms.
 

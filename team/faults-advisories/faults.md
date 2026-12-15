@@ -2,8 +2,6 @@
 title: Faults
 ---
 
-# Faults
-
 A fault is a problem that makes a piece of equipment unsafe or unusable — for example, a frayed cable
 or a broken guard. While a fault is open, the equipment shows as **Faulty** and cannot be inspected.
 

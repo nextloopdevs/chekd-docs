@@ -2,8 +2,6 @@
 title: Creating trackers
 ---
 
-# Creating trackers
-
 > Read **[Trackers overview](/team/trackers/overview)** first.
 
 ## Where to find it

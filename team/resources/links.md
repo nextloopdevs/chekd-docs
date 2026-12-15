@@ -2,8 +2,6 @@
 title: Links
 ---
 
-# Links
-
 A link list keeps useful links together: the site's emergency numbers, a supplier's WhatsApp, a
 booking page, a training video. Share a list by link or QR code — anyone who opens it can tap a link
 to visit it, call, text or email, without logging in.

@@ -2,8 +2,6 @@
 title: Tracker forms
 ---
 
-# Tracker forms
-
 Tracker forms are the forms filled in for each item on a tracker — for example "Foundations",
 "First fix electrics" or "Handover checklist". One form can be used on many trackers.
 

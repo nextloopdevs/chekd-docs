@@ -2,8 +2,6 @@
 title: Downloads
 ---
 
-# Downloads
-
 You can download everything recorded on a tracker item — its forms as PDFs, photos, videos, signatures
 and files — as one zip file. Large items take a while to prepare, so CHEKD prepares the zip in the
 background and emails you when it is ready.

@@ -2,8 +2,6 @@
 title: Attendance records
 ---
 
-# Attendance records
-
 Every sign-in and sign-out is kept as an attendance record: who, where, when they arrived and left, how
 long they stayed, and their answers, signature and selfie.
 

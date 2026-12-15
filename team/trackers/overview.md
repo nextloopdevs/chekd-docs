@@ -2,8 +2,6 @@
 title: Trackers overview
 ---
 
-# Trackers overview
-
 A tracker follows a set of similar items through the work each one needs. A housebuilder might track
 every plot on a site through foundations, brickwork, roof and handover. Each item has one or more forms
 to fill in; as forms are completed, CHEKD shows the progress of every item and of the tracker as a whole.

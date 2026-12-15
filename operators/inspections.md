@@ -2,8 +2,6 @@
 title: Inspections
 ---
 
-# Inspections
-
 Inspecting equipment means working through the organisation's checklist for it, saying whether it is
 safe to use, and signing.
 

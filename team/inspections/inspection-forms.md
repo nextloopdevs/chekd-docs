@@ -2,8 +2,6 @@
 title: Inspection forms
 ---
 
-# Inspection forms
-
 An inspection form is the checklist someone fills in when they inspect a piece of equipment. You
 build your own, or start from one of CHEKD's ready-made templates, and link it to your equipment.
 Scanning the equipment's QR code then opens the form.

@@ -2,8 +2,6 @@
 title: General settings
 ---
 
-# General settings
-
 General settings apply to your whole organisation.
 
 > You need the Administrator role.

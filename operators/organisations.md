@@ -2,8 +2,6 @@
 title: Organisations
 ---
 
-# Organisations
-
 An organisation is a business that uses CHEKD, such as the company whose site you work on. Linking your
 account to an organisation lets it see you in its list of operators, give you a location, add you to its
 trackers and see your credentials (if you allow it). Some organisations only let linked operators

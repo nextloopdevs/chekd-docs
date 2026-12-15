@@ -2,8 +2,6 @@
 title: Your dashboard
 ---
 
-# Your dashboard
-
 Your dashboard opens when you log in. Click **Dashboard** in the menu to come back to it.
 
 | Part | What it shows |

@@ -2,8 +2,6 @@
 title: Incidents
 ---
 
-# Incidents
-
 Use incidents to record anything that happens on site that should be reported — an injury, a near miss,
 a spill, damage to property. Anyone who works for you, including linked operators, can report an
 incident. People who manage incidents can then follow them up and mark them resolved.

@@ -2,8 +2,6 @@
 title: My credentials
 ---
 
-# My credentials
-
 Credentials are your cards and certificates — your CSCS card, first aid certificate, licences and so on.
 Add them once and they stay with your account, ready to show any organisation you work for.
 

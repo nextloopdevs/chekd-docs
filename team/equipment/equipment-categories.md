@@ -2,8 +2,6 @@
 title: Categories
 ---
 
-# Categories
-
 Categories group similar things together so they are easier to find and filter — for example
 "Ladders", "Fire Extinguishers" or "Vehicles". CHEKD keeps a separate set of categories for each of
 these areas:

@@ -2,8 +2,6 @@
 title: Archiving locations
 ---
 
-# Archiving locations
-
 When you have finished working at a location, archive it. Archiving does not delete anything: the
 location and all of its records are set aside and can be restored at any time.
 

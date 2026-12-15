@@ -2,8 +2,6 @@
 title: Location dashboard
 ---
 
-# Location dashboard
-
 Every location has its own dashboard: one page with everything happening at that site. It is also
 the page people reach when they scan the location's QR code, so it doubles as the site's safety
 noticeboard.

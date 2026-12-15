@@ -2,8 +2,6 @@
 title: Operators
 ---
 
-# Operators
-
 Operators are people with their own CHEKD account who carry out work at your locations: inspecting
 equipment, reporting faults, filling in forms, signing in to attendance and working on trackers. One
 operator can work for several organisations.

@@ -2,8 +2,6 @@
 title: Team members
 ---
 
-# Team members
-
 Team members are the people in your organisation who use CHEKD to run things: managing locations,
 equipment, forms, faults and settings. Each team member has a **user role** that decides what they can
 see and do.

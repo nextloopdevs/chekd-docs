@@ -2,8 +2,6 @@
 title: Your profile
 ---
 
-# Your profile
-
 Open the menu under your name at the top of the page.
 
 | Item | What it is for |

@@ -2,8 +2,6 @@
 title: Form builder
 ---
 
-# Form builder
-
 CHEKD uses one drag-and-drop form builder for all of its forms. You use it to build:
 
 - **[Inspection forms](/team/inspections/inspection-forms)** — filled in when equipment is inspected

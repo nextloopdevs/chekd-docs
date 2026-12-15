@@ -2,8 +2,6 @@
 title: Forms
 ---
 
-# Forms
-
 Organisations use forms for permits, checklists, toolbox talks and more. You open a form by scanning its
 QR code or opening a link the organisation sends you.
 

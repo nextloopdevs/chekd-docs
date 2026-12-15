@@ -2,8 +2,6 @@
 title: Announcements and incidents
 ---
 
-# Announcements and incidents
-
 ## Announcements
 
 **Announcements** in the menu lists messages from the organisations you are linked to — new site rules,

@@ -2,8 +2,6 @@
 title: Faults and advisories
 ---
 
-# Faults and advisories
-
 | | Fault | Advisory |
 |---|---|---|
 | Use when | The equipment is unsafe or does not work | It needs attention but is still safe to use |

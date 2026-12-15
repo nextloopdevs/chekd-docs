@@ -2,8 +2,6 @@
 title: Advisories
 ---
 
-# Advisories
-
 An advisory is something about a piece of equipment that needs attention, but does not make it unsafe
 to use — for example, worn grips, a missing label or a service coming up. While an advisory is open and
 there are no faults, the equipment shows as **Advisory**.

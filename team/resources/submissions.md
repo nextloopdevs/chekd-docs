@@ -2,8 +2,6 @@
 title: Submissions
 ---
 
-# Submissions
-
 Every time someone fills in a **[form](/team/resources/resource-forms)**, CHEKD keeps it as a submission:
 their answers, photos, signatures and files, with who submitted it and when.
 

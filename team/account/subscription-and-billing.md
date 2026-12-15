@@ -2,8 +2,6 @@
 title: Subscription and billing
 ---
 
-# Subscription and billing
-
 Your plan decides how many users, locations, pieces of equipment and resources you can have, and which
 optional modules you can use.
 

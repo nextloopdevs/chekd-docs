@@ -1,6 +1,5 @@
 ---
 title: Your profile
-description: Update your details, avatar, password, theme and language, and find your credentials, bio page, stats and activity reports.
 ---
 
 # Your profile

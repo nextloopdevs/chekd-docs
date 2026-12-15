@@ -1,6 +1,5 @@
 ---
 title: Sign-off
-description: Send completed tracker work to an outside contact — such as the main contractor — to review and sign off, stage by stage.
 ---
 
 # Sign-off

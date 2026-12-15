@@ -1,6 +1,5 @@
 ---
 title: QR codes
-description: Print equipment QR codes so anyone can inspect equipment or report a problem by scanning it.
 ---
 
 # QR codes

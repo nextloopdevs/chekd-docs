@@ -1,6 +1,5 @@
 ---
 title: Welcome to CHEKD
-description: What CHEKD is, who it is for, and which guide to read.
 ---
 
 # Welcome to CHEKD

@@ -1,6 +1,5 @@
 ---
 title: Archiving locations
-description: Set aside a location you have finished working at, without deleting anything, and restore it later.
 ---
 
 # Archiving locations

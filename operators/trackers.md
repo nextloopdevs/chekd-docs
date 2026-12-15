@@ -1,6 +1,5 @@
 ---
 title: Trackers
-description: Fill in the forms on trackers an organisation has added you to.
 ---
 
 # Trackers

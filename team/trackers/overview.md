@@ -1,6 +1,5 @@
 ---
 title: Trackers overview
-description: Track the progress of many similar items — plots, units, rooms, assets — through the forms each one needs.
 ---
 
 # Trackers overview

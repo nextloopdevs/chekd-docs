@@ -1,6 +1,5 @@
 ---
 title: Requests for quotation
-description: Ask suppliers to quote for items on a requisition, and talk to them about it — no supplier login needed.
 ---
 
 # Requests for quotation

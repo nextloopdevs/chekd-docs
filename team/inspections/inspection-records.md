@@ -1,6 +1,5 @@
 ---
 title: Inspection records
-description: Find, view, download, export and archive completed inspections.
 ---
 
 # Inspection records

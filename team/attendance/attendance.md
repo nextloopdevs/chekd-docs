@@ -1,6 +1,5 @@
 ---
 title: Attendance records
-description: See who is on site now, who came and went, and export attendance for any period.
 ---
 
 # Attendance records

@@ -1,6 +1,5 @@
 ---
 title: Form builder
-description: Build your own forms by dragging in fields — text, choices, photos, videos, files, signatures and more.
 ---
 
 # Form builder

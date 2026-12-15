@@ -1,6 +1,5 @@
 ---
 title: Schedules
-description: Plan services, maintenance, repairs and other work on your equipment, with email reminders.
 ---
 
 # Schedules

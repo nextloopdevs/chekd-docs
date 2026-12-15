@@ -1,6 +1,5 @@
 ---
 title: My credentials
-description: Keep your training cards and certificates in one place and choose who can see them.
 ---
 
 # My credentials

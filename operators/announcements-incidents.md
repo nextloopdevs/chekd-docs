@@ -1,6 +1,5 @@
 ---
 title: Announcements and incidents
-description: Read messages from the organisations you work for, and report incidents on site.
 ---
 
 # Announcements and incidents

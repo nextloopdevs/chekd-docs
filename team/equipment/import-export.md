@@ -1,6 +1,5 @@
 ---
 title: Import and export
-description: Add equipment in bulk from an Excel file, and export your equipment register to Excel.
 ---
 
 # Import and export

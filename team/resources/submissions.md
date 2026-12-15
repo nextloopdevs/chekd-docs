@@ -1,6 +1,5 @@
 ---
 title: Submissions
-description: View, download and export completed forms, and manage forms still in progress.
 ---
 
 # Submissions

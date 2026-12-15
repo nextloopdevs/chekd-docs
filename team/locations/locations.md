@@ -1,6 +1,5 @@
 ---
 title: Locations
-description: Add and manage the sites where you keep equipment and where people work.
 ---
 
 # Locations

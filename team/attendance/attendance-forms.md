@@ -1,6 +1,5 @@
 ---
 title: Attendance sign-in form
-description: Set up the sign-in form and the QR code people scan to sign in and out at a location.
 ---
 
 # Attendance sign-in form

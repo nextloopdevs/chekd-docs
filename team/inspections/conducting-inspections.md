@@ -1,6 +1,5 @@
 ---
 title: Conducting inspections
-description: What happens when someone scans an equipment QR code — inspecting, reporting a fault or advisory, and viewing details.
 ---
 
 # Conducting inspections

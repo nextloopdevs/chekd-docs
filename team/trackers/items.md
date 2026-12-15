@@ -1,6 +1,5 @@
 ---
 title: Items and forms
-description: Add items and sub-items, fill in tracker forms, attach files, and archive items.
 ---
 
 # Items and forms

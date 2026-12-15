@@ -1,6 +1,5 @@
 ---
 title: How CHEKD works
-description: The key ideas behind CHEKD — organisations, locations, team members, operators, user roles and plans.
 ---
 
 # How CHEKD works

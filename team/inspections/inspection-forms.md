@@ -1,6 +1,5 @@
 ---
 title: Inspection forms
-description: Build the forms used to inspect your equipment, from scratch or from a CHEKD template.
 ---
 
 # Inspection forms

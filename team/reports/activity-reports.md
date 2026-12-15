@@ -1,6 +1,5 @@
 ---
 title: Activity reports
-description: Get a daily, weekly or monthly email summarising what has happened on your sites.
 ---
 
 # Activity reports

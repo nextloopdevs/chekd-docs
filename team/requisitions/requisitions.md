@@ -1,6 +1,5 @@
 ---
 title: Requisitions
-description: Request materials and equipment for a site, and track each item from order to delivery.
 ---
 
 # Requisitions

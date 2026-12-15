@@ -1,6 +1,5 @@
 ---
 title: Team members
-description: Invite colleagues to your CHEKD account, give them a user role and manage their accounts.
 ---
 
 # Team members

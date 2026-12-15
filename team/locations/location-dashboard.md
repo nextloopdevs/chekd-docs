@@ -1,6 +1,5 @@
 ---
 title: Location dashboard
-description: One page per site with its safety information, announcements, inspections, issues, resources, trackers and attendance.
 ---
 
 # Location dashboard

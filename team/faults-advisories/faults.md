@@ -1,6 +1,5 @@
 ---
 title: Faults
-description: Report problems with equipment, assign them, add notes and files, and mark them resolved.
 ---
 
 # Faults

@@ -1,6 +1,5 @@
 ---
 title: Your dashboard
-description: Your starting point — your activity at a glance and equipment search.
 ---
 
 # Your dashboard

@@ -1,6 +1,5 @@
 ---
 title: Signing in and out
-description: Sign in when you arrive at a site and sign out when you leave.
 ---
 
 # Signing in and out

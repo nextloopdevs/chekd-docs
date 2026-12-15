@@ -1,6 +1,5 @@
 ---
 title: Categories
-description: Group your equipment and forms into categories.
 ---
 
 # Categories

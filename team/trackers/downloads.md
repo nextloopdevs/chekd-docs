@@ -1,6 +1,5 @@
 ---
 title: Downloads
-description: Download a zip of everything recorded on a tracker item.
 ---
 
 # Downloads

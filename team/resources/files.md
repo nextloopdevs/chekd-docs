@@ -1,6 +1,5 @@
 ---
 title: Files
-description: Keep documents in folders and share a folder with anyone by link or QR code.
 ---
 
 # Files

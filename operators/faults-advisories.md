@@ -1,6 +1,5 @@
 ---
 title: Faults and advisories
-description: Report problems with equipment and follow what you have reported.
 ---
 
 # Faults and advisories

@@ -1,6 +1,5 @@
 ---
 title: User roles
-description: Decide what each team member can see and do, area by area.
 ---
 
 # User roles

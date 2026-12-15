@@ -1,6 +1,5 @@
 ---
 title: Organisations
-description: Link your account to the organisations you work for — ask to join, accept invitations, or leave.
 ---
 
 # Organisations

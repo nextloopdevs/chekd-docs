@@ -1,6 +1,5 @@
 ---
 title: Creating your account
-description: Sign your business up for CHEKD, confirm your email address and finish setting up your account.
 ---
 
 # Creating your account

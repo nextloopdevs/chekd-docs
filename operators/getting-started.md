@@ -1,6 +1,5 @@
 ---
 title: Getting started for operators
-description: What an operator is in CHEKD, how you work with organisations, and how to find your way around.
 ---
 
 # Getting started for operators

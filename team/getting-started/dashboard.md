@@ -1,6 +1,5 @@
 ---
 title: Your dashboard
-description: What the CHEKD home dashboard shows and how it changes depending on your locations.
 ---
 
 # Your dashboard

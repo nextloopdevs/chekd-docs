@@ -1,6 +1,5 @@
 ---
 title: General settings
-description: Choose which operators can work for you, and other organisation-wide settings.
 ---
 
 # General settings

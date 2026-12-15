@@ -1,6 +1,5 @@
 ---
 title: Tracker settings
-description: Choose whether signed-off work is locked, and which stages a contact may sign.
 ---
 
 # Tracker settings

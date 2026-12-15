@@ -1,6 +1,5 @@
 ---
 title: Forms
-description: Fill in an organisation's forms, save them to finish later, and see what you have submitted.
 ---
 
 # Forms

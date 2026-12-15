@@ -1,6 +1,5 @@
 ---
 title: Signing up
-description: Create your free operator account, complete your profile and log in.
 ---
 
 # Signing up

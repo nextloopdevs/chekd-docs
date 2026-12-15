@@ -1,6 +1,5 @@
 ---
 title: Form templates
-description: Save a form design once and use it as the starting point for new forms.
 ---
 
 # Form templates

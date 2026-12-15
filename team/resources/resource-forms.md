@@ -1,6 +1,5 @@
 ---
 title: Forms
-description: Build any form your business uses — permits, checklists, audits, toolbox talks — and share it by link or QR code.
 ---
 
 # Forms

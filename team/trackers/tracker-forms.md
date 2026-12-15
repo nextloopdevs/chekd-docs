@@ -1,6 +1,5 @@
 ---
 title: Tracker forms
-description: Build the forms filled in for each item on a tracker.
 ---
 
 # Tracker forms

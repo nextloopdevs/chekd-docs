@@ -1,6 +1,5 @@
 ---
 title: Logging in
-description: Log in to CHEKD, reset a forgotten password, and accept an invitation from your organisation.
 ---
 
 # Logging in

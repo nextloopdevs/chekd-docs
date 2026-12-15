@@ -1,6 +1,5 @@
 ---
 title: Advisories
-description: Record issues that need attention but do not stop equipment being used.
 ---
 
 # Advisories

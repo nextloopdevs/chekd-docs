@@ -1,6 +1,5 @@
 ---
 title: Account details
-description: Your company logo, video storage usage and account ID.
 ---
 
 # Account details

@@ -1,6 +1,5 @@
 ---
 title: Your profile
-description: Your profile, bio page, stats, password, theme and downloads.
 ---
 
 # Your profile

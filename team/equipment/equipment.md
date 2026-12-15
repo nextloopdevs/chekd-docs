@@ -1,6 +1,5 @@
 ---
 title: Equipment
-description: Keep a register of your equipment, its status, files, links and history.
 ---
 
 # Equipment

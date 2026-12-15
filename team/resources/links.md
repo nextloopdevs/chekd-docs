@@ -1,6 +1,5 @@
 ---
 title: Links
-description: Put useful links, phone numbers and contacts in a list and share it by link or QR code.
 ---
 
 # Links

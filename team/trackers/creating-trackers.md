@@ -1,6 +1,5 @@
 ---
 title: Creating trackers
-description: Set up a tracker, choose its forms and people, and manage it.
 ---
 
 # Creating trackers

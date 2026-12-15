@@ -1,6 +1,5 @@
 ---
 title: Subscription and billing
-description: See your plan and its limits, change plan, and view your payments.
 ---
 
 # Subscription and billing

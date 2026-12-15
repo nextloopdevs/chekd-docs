@@ -1,6 +1,5 @@
 ---
 title: Operators
-description: Link operators to your organisation, accept their requests, give them a location and control their access.
 ---
 
 # Operators

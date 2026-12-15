@@ -1,6 +1,5 @@
 ---
 title: Incidents
-description: Record accidents, near misses and other incidents at your locations, and track them to resolution.
 ---
 
 # Incidents

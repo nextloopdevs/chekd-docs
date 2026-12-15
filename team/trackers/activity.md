@@ -1,6 +1,5 @@
 ---
 title: Tracker activity
-description: See every change made on your trackers, field by field, and export it.
 ---
 
 # Tracker activity

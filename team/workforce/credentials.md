@@ -1,6 +1,5 @@
 ---
 title: Credentials
-description: See and verify the training cards, licences and other credentials of your team and operators, and create your own credential types.
 ---
 
 # Credentials

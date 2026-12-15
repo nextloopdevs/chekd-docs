@@ -1,6 +1,5 @@
 ---
 title: Inspections
-description: Inspect equipment by scanning its QR code or NFC tag, and see your past inspections.
 ---
 
 # Inspections

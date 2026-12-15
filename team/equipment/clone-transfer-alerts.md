@@ -1,6 +1,5 @@
 ---
 title: Clone, transfer and alerts
-description: Copy equipment, hand equipment over to another CHEKD organisation, and get alerted when an inspection is missed.
 ---
 
 # Clone, transfer and alerts

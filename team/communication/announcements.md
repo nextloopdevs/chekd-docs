@@ -1,6 +1,5 @@
 ---
 title: Announcements
-description: Post news and safety messages for everyone at one location, or across your whole organisation.
 ---
 
 # Announcements
